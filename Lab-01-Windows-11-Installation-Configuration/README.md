@@ -123,4 +123,68 @@ This opened the local account creation window.
 
 ## Evidence
 
-Screenshots documenting the installation, configuration, system verification and network testing will be stored in the `Screenshots` folder within this project.
+The following screenshots provide evidence of the installation, configuration, testing and verification completed during Lab 01.
+
+### 5.1 Host System and Hyper-V Preparation
+
+**Figure 1 – Host System Information**
+
+![Figure 1 – Host System Information](Screenshots/01-host-system-information.png)
+
+**Figure 2 – Hardware Virtualisation Status**
+
+![Figure 2 – Hardware Virtualisation Status](Screenshots/02-hardware-virtualisation-status.png)
+
+**Figure 3 – Hyper-V Feature Configuration**
+
+![Figure 3 – Hyper-V Feature Configuration](Screenshots/03-hyper-v-feature-configuration.png)
+
+### 5.2 Windows 11 Installation and Configuration
+
+**Figure 4 – Windows 11 Installation Preparation**
+
+![Figure 4 – Windows 11 Installation Preparation](Screenshots/04-windows-11-installation-preparation.png)
+
+**Figure 5 – Windows 11 Installation Progress**
+
+![Figure 5 – Windows 11 Installation Progress](Screenshots/05-windows-11-installation-progress.png)
+
+**Figure 6 – Regional Configuration**
+
+![Figure 6 – Regional Configuration](Screenshots/06-regional-configuration.png)
+
+**Figure 7 – VM Device Name**
+
+![Figure 7 – VM Device Name](Screenshots/07-vm-device-name.png)
+
+**Figure 8 – Local User Account Creation**
+
+![Figure 8 – Local User Account Creation](Screenshots/08-local-user-account-creation.png)
+
+**Figure 9 – VM User Sign-In**
+
+![Figure 9 – VM User Sign-In](Screenshots/09-vm-user-sign-in.png)
+
+**Figure 10 – VM System Specifications**
+
+![Figure 10 – VM System Specifications](Screenshots/10-vm-system-specifications.png)
+
+### 5.3 Windows Updates and Network Connectivity
+
+**Figure 11 – Windows Update Status**
+
+![Figure 11 – Windows Update Status](Screenshots/11-windows-update-status.png)
+
+**Figure 12 – Network Connectivity Test**
+
+![Figure 12 – Network Connectivity Test](Screenshots/12-network-connectivity-test.png)
+
+### 5.4 VM Security and Hyper-V Overview
+
+**Figure 13 – VM Security Configuration**
+
+![Figure 13 – VM Security Configuration](Screenshots/13-vm-security-configuration.png)
+
+**Figure 14 – Hyper-V Machine Overview**
+
+![Figure 14 – Hyper-V Machine Overview](Screenshots/14-hyper-v-machine-overview.png)
