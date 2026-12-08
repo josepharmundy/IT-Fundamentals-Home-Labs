@@ -107,30 +107,30 @@ Screenshots demonstrating the practical work will be included below.
 ### 5.1 Sarah – User Access Testing
 
 - Sarah being denied access to James's folder.
-  ![Sarah access denied](Screenshots/01-Sarah Acess Denied.png)
+<img src="Screenshots/01-Sarah%20Acess%20Denied.png" width="600">
   
 - Sarah successfully creating her own work document.
-  ![Sarah successful file creation](Screenshots/02- Sarah-Work-Documents.png)
+<img src="Screenshots/02-%20Sarah-Work-Documents.png" width="600">
   
 - Sarah successfully editing her work document.
-  ![Sarah file editing](Screenshots/03- Sarah File Editing.png)
+<img src="Screenshots/03-%20Sarah%20File%20Editing.png" width="600">
 
 ### 5.2 James – User Access Testing
 
 - James being denied access to Sarah's folder.
-  ![James access denied](Screenshots/04-  James Access Denied.png)
+<img src="Screenshots/04-%20%20James%20Access%20Denied.png" width="600">
   
 - James successfully creating his own work document.
-  ![James successful file creation](Screenshots/05- James Successful File Creation.png)
+<img src="Screenshots/05-%20James%20Successful%20File%20Creation.png" width="600">
   
 - James successfully editing his work document.
-  ![James file editing](Screenshots/06- James File Editing.png)
+<img src="Screenshots/06-%20James%20File%20Editing.png" width="600">
   
 
 ### 5.3 Administrator Verification
 
 - Elevated PowerShell output confirming administrator access to both users' folders.
-  ![Administrator access verification](Screenshots/07- Administrator Access Verification.png)
+<img src="Screenshots/07-%20Administrator%20Access%20Verification.png" width="600">
   
 
 ## 6. Simulated IT Support Tickets
