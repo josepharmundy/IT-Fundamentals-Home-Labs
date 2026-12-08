@@ -118,7 +118,7 @@ Screenshots demonstrating the practical work will be included below.
 ### 5.2 James – User Access Testing
 
 - James being denied access to Sarah's folder.
-<img src="Screenshots/04-%20%20James%20Access%20Denied.png" width="600">
+<img src="Screenshots/04-%20James%20Access%20Denied.png" width="600">
   
 - James successfully creating his own work document.
 <img src="Screenshots/05-%20James%20Successful%20File%20Creation.png" width="600">
