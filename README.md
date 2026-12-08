@@ -43,9 +43,11 @@ Key activities included:
 
 ## About Me
 
-I am developing my skills in IT and cybersecurity through independent study, practical home labs and industry-recognised certifications.
+I am developing my skills in IT and cybersecurity through independent study, professional certifications and practical home lab projects.
 
-My aim is to build a strong technical foundation and progress towards a career in IT support and cybersecurity.
+I have successfully achieved my **CompTIA A+ certification** and am continuing to build my technical knowledge through hands-on experience with Windows, virtualisation, networking, troubleshooting and other IT fundamentals.
+
+I use this repository to document my practical learning, showcase completed projects and demonstrate the skills I am developing as I work towards a career in IT and, eventually, cybersecurity.
 
 ---
 
