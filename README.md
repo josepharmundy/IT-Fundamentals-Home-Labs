@@ -62,6 +62,24 @@ Key activities included:
 
 [View Lab 02 documentation and screenshot evidence](./Lab-02-Windows-11-User-Account-Management-File-Permissions/)
 
+### Lab 03 – Windows Troubleshooting & IT Support
+
+**Status:** Completed
+
+Investigated common Windows 11 system issues using built-in troubleshooting and diagnostic tools.
+
+Key activities included:
+
+- Monitoring system performance using Task Manager and Resource Monitor.
+- Checking Windows activation status.
+- Investigating Windows events using Event Viewer.
+- Reviewing startup applications and Windows services.
+- Running SFC and DISM system integrity checks.
+- Investigating system stability using Reliability Monitor.
+- Working through simulated IT support scenarios.
+
+[View Lab 03 on GitHub](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/tree/main/Lab-03-Windows-Troubleshooting-IT-Support)
+
 ## About Me
 
 I am developing my skills in IT and cybersecurity through independent study, professional certifications and practical home lab projects.
