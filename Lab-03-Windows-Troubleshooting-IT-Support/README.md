@@ -223,4 +223,4 @@ The following screenshots demonstrate the practical activities and findings.
 
 **Figure 4 – Event Viewer DistributedCOM Event**
 
-<img src="Screenshots/04
+<img src="Screenshots/04-Event-Viewer-DistributedCOM-10016.png" width="600">
