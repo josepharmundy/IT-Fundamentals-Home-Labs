@@ -39,7 +39,28 @@ Key activities included:
 
 **Technologies:** Windows 11 Pro, Microsoft Hyper-V, Windows PowerShell
 
-*Detailed project documentation and screenshot evidence will be available in the Lab 01 project folder.*
+[View Lab 01 documentation and screenshot evidence](./Lab-01-Windows-11-Installation-Configuration/)
+
+### Lab 02 – Windows 11 User Account Management & File Permissions
+
+**Status:** Completed
+
+Created and managed local Windows user accounts and configured NTFS file permissions within a Windows 11 Pro virtual machine.
+
+Key activities included:
+
+- Creating local standard user accounts
+- Managing user and administrator privileges
+- Creating separate departmental folders
+- Configuring NTFS Modify permissions
+- Troubleshooting inherited folder permissions
+- Testing access restrictions using separate user accounts
+- Verifying administrator access using elevated PowerShell
+- Completing simulated IT support scenarios
+
+**Technologies:** Windows 11 Pro, Microsoft Hyper-V, Computer Management, NTFS Permissions, Windows PowerShell
+
+[View Lab 02 documentation and screenshot evidence](./Lab-02-Windows-11-User-Account-Management-File-Permissions/)
 
 ## About Me
 
