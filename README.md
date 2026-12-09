@@ -66,7 +66,7 @@ Key activities included:
 
 **Status:** Completed
 
-Investigated common Windows 11 system issues using built-in troubleshooting and diagnostic tools.
+Investigated and troubleshot common Windows 11 system issues using built-in diagnostic and troubleshooting tools.
 
 Key activities included:
 
@@ -76,9 +76,11 @@ Key activities included:
 - Reviewing startup applications and Windows services.
 - Running SFC and DISM system integrity checks.
 - Investigating system stability using Reliability Monitor.
-- Working through simulated IT support scenarios.
+- Completing simulated IT support scenarios.
 
-[View Lab 03 on GitHub](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/tree/main/Lab-03-Windows-Troubleshooting-IT-Support)
+**Technologies:** Windows 11 Pro, Microsoft Hyper-V, Task Manager, Resource Monitor, Event Viewer, Windows Services, Windows PowerShell, SFC, DISM, Reliability Monitor.
+
+[View Lab 03 documentation and screenshot evidence](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/blob/main/Lab-03-Windows-Troubleshooting-IT-Support)
 
 ## About Me
 
