@@ -224,3 +224,81 @@ The following screenshots demonstrate the practical activities and findings.
 **Figure 4 – Event Viewer DistributedCOM Event**
 
 <img src="Screenshots/04-Event-Viewer-DistributedCOM-10016.png" width="600">
+
+### Figure 5 – Task Manager Startup Applications
+
+Shows the applications configured to launch when Windows starts, including their enabled status.
+
+<img src="Screenshots/05-Task-Manager-Startup-Apps.png" width="600">
+
+### Figure 6 – Windows Update Service
+
+Shows the Windows Update service status and startup configuration in the Windows Services console.
+
+<img src="Screenshots/06-Windows-Update-Service.png" width="600">
+
+### Figure 7 – System File Checker (SFC) Results
+
+Shows the results of running `sfc /scannow`. Windows Resource Protection did not find any integrity violations.
+
+<img src="Screenshots/07-SFC-System-File-Check.png" width="600">
+
+### Figure 8 – DISM System Health Check
+
+Shows the results of running `DISM /Online /Cleanup-Image /ScanHealth`. No component store corruption was detected.
+
+<img src="Screenshots/08-DISM-System-Health-Check.png" width="600">
+
+### Figure 9 – Reliability Monitor Critical Event
+
+Shows a critical event recorded in Reliability Monitor relating to Windows not being properly shut down.
+
+<img src="Screenshots/09-Reliability-Monitor-Critical-Event.png" width="600">
+
+---
+
+## 6. Problems & Solutions
+
+During the investigation, several Windows events and system statuses were identified:
+
+- **Windows Activation:** Event ID 8198 was identified in the Application log. Windows Settings showed that Windows was not activated and no product key was found. No activation changes were made because a valid licence is required.
+- **DistributedCOM Warning:** Event ID 10016 was identified in the System log. This was recorded as an observed Windows warning; no configuration changes were made.
+- **System File Integrity:** SFC completed successfully and reported no integrity violations.
+- **Component Store Health:** DISM reported no component store corruption.
+- **Reliability Monitor:** A critical event relating to an improper shutdown was identified. No cause was assumed because the available details did not establish one.
+
+The investigation focused on gathering evidence and understanding the reported conditions rather than making unnecessary system changes.
+
+## 7. What I Learned
+
+Through this lab, I developed practical experience in:
+
+- Using Task Manager to investigate system performance and running processes.
+- Using Resource Monitor to examine memory usage and system resource activity.
+- Checking Windows activation status.
+- Navigating Event Viewer and identifying relevant Windows events.
+- Reviewing startup applications and Windows services.
+- Running SFC and DISM to check Windows system integrity and component store health.
+- Using Reliability Monitor to investigate system stability.
+- Applying a structured troubleshooting approach to simulated IT support scenarios.
+
+## 8. Skills Demonstrated
+
+- Windows 11 troubleshooting and system administration.
+- System performance monitoring.
+- Event log investigation.
+- Windows services and startup management.
+- Command-line troubleshooting using PowerShell and Command Prompt.
+- System integrity verification.
+- Technical investigation and evidence gathering.
+- IT support problem-solving and documentation.
+
+## 9. Project Conclusion
+
+This project provided practical experience investigating common Windows 11 system conditions using built-in troubleshooting and diagnostic tools.
+
+I examined system performance, reviewed Windows event logs, checked activation and service configurations, and performed system integrity checks using SFC and DISM.
+
+The lab also included simulated IT support scenarios to practise identifying symptoms, selecting appropriate diagnostic tools, interpreting results and documenting findings.
+
+No system configuration changes were required during this investigation. The project strengthened my understanding of Windows troubleshooting and provided a foundation for further IT support and system administration labs.
