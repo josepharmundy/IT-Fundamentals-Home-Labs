@@ -82,6 +82,26 @@ Key activities included:
 
 [View Lab 03 documentation and screenshot evidence](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/blob/main/Lab-03-Windows-Troubleshooting-IT-Support)
 
+### Lab 04 – PowerShell Fundamentals & Basic Automation
+
+**Status:** Completed
+
+Developed practical Windows PowerShell skills within a Windows 11 Pro virtual machine, focusing on system administration, troubleshooting and basic automation.
+
+**Key activities included:**
+
+- PowerShell file and directory management
+- Retrieving Windows system information
+- Process and service management
+- Local user account inspection
+- Basic network connectivity troubleshooting
+- Creating and executing PowerShell automation scripts
+- Developing an automated IT system check
+
+**Technologies:** Windows 11 Pro, Microsoft Hyper-V, Windows PowerShell 5.1, PowerShell Scripting, Windows System Administration
+
+[View Lab 04 – PowerShell Fundamentals & Basic Automation](Lab-04-PowerShell-Fundamentals/README.md)
+
 ## About Me
 
 I am developing my skills in IT and cybersecurity through independent study, professional certifications and practical home lab projects.
