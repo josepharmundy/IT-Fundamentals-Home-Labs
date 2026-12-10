@@ -90,67 +90,67 @@ Screenshots documenting the practical exercises are included below.
 
 Demonstrates creating directories and files, writing text, retrieving file contents and listing directory items.
 
-![Figure 1 – PowerShell File Management](images/Lab04-01-PowerShell-File-Management.png)
+![Figure 1 – PowerShell File Management](Screenshots/Lab04-01-PowerShell-File-Management.png)
 
 ### Figure 2 – PowerShell System Information
 
 Demonstrates retrieving computer and Windows operating system information through PowerShell.
 
-![Figure 2 – PowerShell System Information](images/Lab04-02-PowerShell-System-Information.png)
+![Figure 2 – PowerShell System Information](Screenshots/Lab04-02-PowerShell-System-Information.png)
 
 ### Figure 3 – PowerShell Process Management
 
 Demonstrates listing, inspecting, filtering and sorting running Windows processes.
 
-![Figure 3 – PowerShell Process Management](images/Lab04-03-PowerShell-Process-Management.png)
+![Figure 3 – PowerShell Process Management](Screenshots/Lab04-03-PowerShell-Process-Management.png)
 
 ### Figure 4 – PowerShell Service Management
 
 Demonstrates inspecting Windows services and filtering services by their running or stopped status.
 
-![Figure 4 – PowerShell Service Management](images/Lab04-04-PowerShell-Service-Management.png)
+![Figure 4 – PowerShell Service Management](Screenshots/Lab04-04-PowerShell-Service-Management.png)
 
 ### Figure 5 – PowerShell Script Creation
 
 Shows the creation of the `SystemReport.ps1` automation script.
 
-![Figure 5 – PowerShell Script Creation](images/Lab04-05-PowerShell-Script-Creation.png)
+![Figure 5 – PowerShell Script Creation](Screenshots/Lab04-05-PowerShell-Script-Creation.png)
 
 ### Figure 6 – PowerShell Execution Policy Troubleshooting
 
 Shows the investigation of the execution policy restriction that initially prevented the script from running.
 
-![Figure 6 – PowerShell Execution Policy Troubleshooting](images/Lab04-06-PowerShell-Execution-Policy-Troubleshooting.png)
+![Figure 6 – PowerShell Execution Policy Troubleshooting](Screenshots/Lab04-06-PowerShell-Execution-Policy-Troubleshooting.png)
 
 ### Figure 7 – PowerShell Script Execution
 
 Demonstrates the successful execution of the system information reporting script.
 
-![Figure 7 – PowerShell Script Execution](images/Lab04-07-PowerShell-Script-Execution.png)
+![Figure 7 – PowerShell Script Execution](Screenshots/Lab04-07-PowerShell-Script-Execution.png)
 
 ### Figure 8 – PowerShell Automated Folder Report
 
 Shows the successful execution of a script that automatically reports directory contents and system details.
 
-![Figure 8 – PowerShell Automated Folder Report](images/Lab04-08-PowerShell-Automated-Folder-Report.png)
+![Figure 8 – PowerShell Automated Folder Report](Screenshots/Lab04-08-PowerShell-Automated-Folder-Report.png)
 
 ### Figure 9 – PowerShell Local User Management
 
 Demonstrates listing local user accounts and inspecting the `labuser` account.
 
-![Figure 9 – PowerShell Local User Management](images/Lab04-09-PowerShell-Local-User-Management.png)
+![Figure 9 – PowerShell Local User Management](Screenshots/Lab04-09-PowerShell-Local-User-Management.png)
 
 ### Figure 10 – PowerShell Network Troubleshooting
 
 Demonstrates checking network adapters and testing external and TCP port 443 connectivity.
 
-![Figure 10 – PowerShell Network Troubleshooting](images/Lab04-10-PowerShell-Network-Troubleshooting.png)
+![Figure 10 – PowerShell Network Troubleshooting](Screenshots/Lab04-10-PowerShell-Network-Troubleshooting.png)
 
 ### Figure 11 – PowerShell Automated IT System Check
 
 Shows the completed automated system check, including the Ethernet adapter status and successful TCP port 443 connectivity test.
 
-![Figure 11 – PowerShell Automated IT System Check](images/Lab04-11-PowerShell-Automated-IT-System-Check.png)
+![Figure 11 – PowerShell Automated IT System Check](Screenshots/Lab04-11-PowerShell-Automated-IT-System-Check.png)
 
 ## Problems & Solutions
 
