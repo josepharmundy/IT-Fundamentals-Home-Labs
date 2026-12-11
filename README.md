@@ -102,6 +102,27 @@ Developed practical Windows PowerShell skills within a Windows 11 Pro virtual ma
 
 [View Lab 04 – PowerShell Fundamentals & Basic Automation](Lab-04-PowerShell-Fundamentals/README.md)
 
+### Lab 05 – Windows Networking Fundamentals & Troubleshooting
+
+**Status:** Completed
+
+Developed practical Windows networking and troubleshooting skills using a Windows 11 Pro virtual machine.
+
+Key activities included:
+
+- Investigating IPv4 addresses, subnet masks and default gateways.
+- Identifying network adapters and checking connection status.
+- Investigating DHCP configuration and DNS servers.
+- Testing network connectivity using `ping`.
+- Performing DNS lookups using `nslookup` and `Resolve-DnsName`.
+- Investigating network routes using `tracert` and Windows routing tables.
+- Testing TCP connectivity to remote servers over port 443.
+- Performing simulated DNS troubleshooting and investigating resolution failures.
+
+**Technologies:** Windows 11 Pro, Microsoft Hyper-V, Windows PowerShell, IPv4 Networking, DHCP, DNS, TCP/IP, Network Troubleshooting.
+
+* [View Lab 05 – Windows Networking Fundamentals & Troubleshooting](Lab-05-Windows-Networking-Fundamentals-Troubleshooting/README.md)
+
 ## About Me
 
 I am developing my skills in IT and cybersecurity through independent study, professional certifications and practical home lab projects.
