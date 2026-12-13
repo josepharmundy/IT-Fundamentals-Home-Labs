@@ -145,7 +145,7 @@ Key activities included:
 
 **Technologies:** Windows Server 2022, Microsoft Hyper-V, Active Directory Domain Services (AD DS), Active Directory Users and Computers, DNS, Windows 11 Pro, IPv4 Networking
 
-[View Lab 06 documentation and screenshot evidence](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/tree/main/Lab-06-Windows-Server-2022-Active-Directory-Administration)
+[View Lab 06 documentation and screenshot evidence](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/tree/main/Lab-06-Windows-Server-2022-Active-Directory)
 
 
 ## About Me
