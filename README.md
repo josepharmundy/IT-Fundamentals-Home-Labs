@@ -123,6 +123,31 @@ Key activities included:
 
 * [View Lab 05 – Windows Networking Fundamentals & Troubleshooting](Lab-05-Windows-Networking-Fundamentals-Troubleshooting/README.md)
 
+### Lab 06 – Windows Server 2022 & Active Directory Administration
+
+**Status:** Completed
+
+Deployed and configured a Windows Server 2022 virtual machine using Microsoft Hyper-V, establishing the foundations of an Active Directory domain environment.
+
+Key activities included:
+
+- Installing and configuring Windows Server 2022
+- Configuring the server hostname and network settings
+- Installing the Active Directory Domain Services (AD DS) role
+- Promoting the server to a domain controller
+- Creating a new Active Directory forest and domain (`corp.example`)
+- Creating IT and HR organisational units
+- Creating and managing domain user accounts
+- Creating an IT Support Team security group
+- Adding users to security groups
+- Investigating DNS configuration and domain connectivity issues
+- Testing network configuration between the server and Windows 11 client
+
+**Technologies:** Windows Server 2022, Microsoft Hyper-V, Active Directory Domain Services (AD DS), Active Directory Users and Computers, DNS, Windows 11 Pro, IPv4 Networking
+
+[View Lab 06 documentation and screenshot evidence](https://github.com/josepharmundy/IT-Fundamentals-Home-Labs/tree/main/Lab-06-Windows-Server-2022-Active-Directory-Administration)
+
+
 ## About Me
 
 I am developing my skills in IT and cybersecurity through independent study, professional certifications and practical home lab projects.
