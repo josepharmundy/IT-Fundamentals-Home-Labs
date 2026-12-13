@@ -116,7 +116,141 @@ Tools and Technologies:
 
 ## Evidence
 
+
 Screenshots documenting the Windows Server 2022 installation, Active Directory configuration, organisational unit creation, domain user management, security group administration and DNS troubleshooting exercises are included below.
+
+**Figure 1 – Windows Server 2022 Installation**
+
+Demonstrates the Windows Server 2022 installation environment within Microsoft Hyper-V.
+
+![Figure 1](Screenshots/01-Windows-Server-2022-Installation.png)
+
+**Figure 2 – Active Directory Domain Services Role**
+
+Demonstrates selecting the Active Directory Domain Services server role through Server Manager.
+
+![Figure 2](Screenshots/02-Active-Directory-Domain-Services-Role.png)
+
+**Figure 3 – AD DS Installation Confirmation**
+
+Shows the confirmation stage of the Active Directory Domain Services installation process.
+
+![Figure 3](Screenshots/03-AD-DS-Installation-Confirmation.png)
+
+**Figure 4 – AD DS Installation Successful**
+
+Demonstrates the successful installation of the Active Directory Domain Services server role.
+
+![Figure 4](Screenshots/04-AD-DS-Installation-Successful.png)
+
+**Figure 5 – New Active Directory Forest**
+
+Shows the creation of a new Active Directory forest using the domain name `corp.example`.
+
+![Figure 5](Screenshots/05-New-Active-Directory-Forest.png)
+
+**Figure 6 – Domain Controller Options**
+
+Demonstrates configuring the domain controller options during Active Directory deployment.
+
+![Figure 6](Screenshots/06-Domain-Controller-Options.png)
+
+**Figure 7 – NetBIOS Domain Configuration**
+
+Shows the NetBIOS domain name configuration associated with the `corp.example` domain.
+
+![Figure 7](Screenshots/07-NetBIOS-Domain-Configuration.png)
+
+**Figure 8 – Domain Controller Review Options**
+
+Demonstrates reviewing the selected Active Directory domain controller configuration.
+
+![Figure 8](Screenshots/08-Domain-Controller-Review-Options.png)
+
+**Figure 9 – Domain Controller Prerequisite Checks**
+
+Shows the prerequisite checks performed before promoting the server to a domain controller.
+
+![Figure 9](Screenshots/09-Domain-Controller-Prerequisite-Checks.png)
+
+**Figure 10 – Domain Controller Configuration**
+
+Demonstrates the domain controller configuration process for the new `corp.example` domain.
+
+![Figure 10](Screenshots/10-Domain-Controller-Configuration.png)
+
+**Figure 11 – Active Directory Domain Structure**
+
+Shows the Active Directory domain structure following domain controller deployment.
+
+![Figure 11](Screenshots/11-Active-Directory-Domain-Structure.png)
+
+**Figure 12 – IT Department Organisational Unit**
+
+Demonstrates the creation of the IT Department organisational unit within Active Directory.
+
+![Figure 12](Screenshots/12-IT-Department-Organisational-Unit.png)
+
+**Figure 13 – Department Organisational Units**
+
+Shows the IT and HR departmental organisational units within Active Directory.
+
+![Figure 13](Screenshots/13-Department-Organisational-Units.png)
+
+**Figure 14 – IT Support Security Group**
+
+Demonstrates the creation of the IT Support Team security group.
+
+![Figure 14](Screenshots/14-IT-Support-Security-Group.png)
+
+**Figure 15 – James Carter Domain User Creation**
+
+Shows the creation of the James Carter domain user account.
+
+![Figure 15](Screenshots/15-James-Carter-Domain-User-Creation.png)
+
+**Figure 16 – IT Support Team Group Membership**
+
+Demonstrates adding James Carter to the IT Support Team security group.
+
+![Figure 16](Screenshots/16-IT-Support-Team-Group-Membership.png)
+
+**Figure 17 – Sarah Thompson Domain User Creation**
+
+Shows the creation of the Sarah Thompson domain user account.
+
+![Figure 17](Screenshots/17-Sarah-Thompson-Domain-User-Creation.png)
+
+**Figure 18 – HR Department User Account**
+
+Demonstrates the HR Department user account within the Active Directory organisational structure.
+
+![Figure 18](Screenshots/18-HR-Department-User-Account.png)
+
+**Figure 19 – Active Directory Department Structure**
+
+Shows the departmental structure within Active Directory, including the IT and HR organisational units.
+
+![Figure 19](Screenshots/19-Active-Directory-Department-Structure.png)
+
+**Figure 20 – Windows 11 Client Network Configuration**
+
+Demonstrates the Windows 11 client network configuration used during the domain connectivity investigation.
+
+![Figure 20](Screenshots/20-Windows-11-Client-Network-Configuration.png)
+
+**Figure 21 – DC01 Static IP Configuration**
+
+Shows the static IP configuration assigned to the Windows Server domain controller.
+
+![Figure 21](Screenshots/21-DC01-Static-IP-Configuration.png)
+
+**Figure 22 – DNS Server Service Status**
+
+Demonstrates the DNS Server service status during the DNS configuration investigation.
+
+![Figure 22](Screenshots/22-DNS-Server-Service-Status.png)
+
 
 ## Problems & Solutions
 
